@@ -1,0 +1,2 @@
+# noctis.cfg
+tsogoo
